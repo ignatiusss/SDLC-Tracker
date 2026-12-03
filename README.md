@@ -159,6 +159,7 @@ The Rust half of this repository is deliberately beginner-oriented: small functi
 | [Contribution guide](CONTRIBUTING.md) | How to work on this repository |
 | [Security policy](SECURITY.md) | Scope and vulnerability reporting |
 | [Changelog](CHANGELOG.md) | Release history |
+| [Research Documentation](docs/research/RESEARCH_DOCUMENTATION.md) | DSRM research record: problem, objectives, literature, architecture, AI-assisted process, executed test gates, limitations |
 
 Reading order: `PRD → SRS → System/Backend/Frontend Architecture → Database → API → Workflows/UI → Acceptance → Testing/Security → Decisions/Roadmap`.
 
