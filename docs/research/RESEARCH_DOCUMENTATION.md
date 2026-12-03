@@ -1,6 +1,6 @@
 # Design and Development of a Local-First Personal Software Development Lifecycle Tracking System Using Rust and React with a Human-in-the-Loop AI-Assisted Software Development Approach
 
-**Project:** Personal SDLC Tracker — `project-root/`
+**Project:** SDLC Learning Lab (application: Personal SDLC Tracker) — `project-root/`
 **Baseline:** Frozen v1.1 documentation package (`docs/`, frozen 2026-12-03) plus the v1.2 Git-reference-only requirement change
 **Methodology:** Design Science Research (DSR) with iterative development (DSRM process model [1][2])
 **Companion record:** Deviations `D-01`…`D-19` in the root [`README.md`](../../README.md)
@@ -316,7 +316,7 @@ facts, not abstractions):
 | 1 | Problem identification & motivation | Personal development work does not fit corporate multi-user trackers; the local-first gap (no accounts, no cloud, offline, data ownership) — the "Why this project" section of the root [`README.md`](../../README.md) and [`docs/PRD.md`](../PRD.md) §§1, 7 |
 | 2 | Definition of objectives for a solution | The frozen v1.1 documentation baseline ([`docs/PRD.md`](../PRD.md), [`docs/SRS.md`](../SRS.md), plus the architecture/API/DB/strategy documents in [`docs/`](../)), with FR-001…FR-013 and NFR-001…NFR-014 as the objective set; v1.2 amendment recorded (FR-008/ADR-013/014) |
 | 3 | Design & development | Phases 1–4 as executed and recorded: foundation (Phase 1), core management (Phase 2), work tracking + attachments (Phase 3), Git reference fields + reporting/exports (Phase 4) — with deviations D-01…D-19 registered per phase in the root [`README.md`](../../README.md) |
-| 4 | Demonstration | The running system on loopback: backend at `http://127.0.0.1:3000`, frontend dev server at port 5173; browser-driven verification of flows (dashboard, task lists, work logs, attachments, reports, theme) with screenshots stored in `docs/screenshots/` (e.g. `docs/screenshots/dashboard-refined-dark.png`, `docs/screenshots/phase4/reports-page.png`) |
+| 4 | Demonstration | The running system on loopback: backend at `http://127.0.0.1:3000`, frontend dev server at port 5173; browser-driven verification of flows (dashboard, task lists, work logs, attachments, reports, theme) with screenshots stored in `docs/screenshots/` (e.g. `docs/screenshots/dashboard-refined-light.png`, `docs/screenshots/phase4/reports-page.png`) |
 | 5 | Evaluation | The actual test gates, all executed: 45 backend tests via `cargo test` (including 13 report tests), 26 frontend Vitest/React-Testing-Library tests, `cargo clippy --all-targets` with zero warnings, `cargo fmt --check` clean, `tsc` clean, clean production build, and content-level verification of exported Markdown/XLSX/PDF files (Chapter 10). No usability study, user survey, or performance benchmark was performed — stated in Chapter 10. |
 | 6 | Communication | This documentation package: the document, the root [`README.md`](../../README.md), public release artifacts (`CHANGELOG.md`, `CONTRIBUTING.md`, `SECURITY.md`, `LICENSE`), and the per-phase screenshots in `docs/screenshots/` |
 
@@ -611,7 +611,7 @@ equally part of the evaluation record.)*
   (projects → tasks → lifecycle transitions → work logs → attachments →
   reports → theme persistence across refresh and backend restart).
 - Screenshot evidence: `docs/screenshots/` —
-  `dashboard-refined-dark.png`, `dashboard-light.png`,
+  `dashboard-refined-light.png`, `dashboard-light.png`,
   `phase2/tasks-light.png`, `phase2/dashboard-dark.png`,
   `phase2/dashboard-light.png`, `phase2/task-detail-light.png`,
   `phase2/projects-light.png`, `phase2/settings-light.png`,

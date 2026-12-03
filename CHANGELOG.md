@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to Personal SDLC Tracker are recorded here.
+All notable changes to SDLC Learning Lab are recorded here. (The application within this project is named Personal SDLC Tracker.)
 
 ## [1.0.0] - Initial Public Release
 

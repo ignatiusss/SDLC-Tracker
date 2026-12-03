@@ -1,6 +1,6 @@
-# Personal SDLC Tracker
+# SDLC Learning Lab
 
-> A local-first workspace for managing your personal software development lifecycle.
+> A Personal Research & Learning Project
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/Rust-stable-orange)](https://www.rust-lang.org)
@@ -8,7 +8,13 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)](https://www.typescriptlang.org)
 [![SQLite](https://img.shields.io/badge/Storage-SQLite-green)](https://www.sqlite.org)
 
-Personal SDLC Tracker is a single-user desktop-style web application for running your own lightweight SDLC on top of local data: projects, tasks, work logs, file attachments, dashboards, and exportable activity reports. Everything runs on your machine — SQLite on disk, no accounts, no cloud, no telemetry.
+An experimental software engineering project exploring the Software Development Life Cycle (SDLC) through the design and development of a local-first application.
+
+Built with Rust, React, TypeScript, SQLite, and Human-in-the-Loop AI-Assisted Development.
+
+This project serves as a practical learning environment for exploring software architecture, backend and frontend development, database design, testing, documentation, and AI-assisted software engineering.
+
+The resulting application is **Personal SDLC Tracker** — a single-user, local-first tool for managing software projects, development tasks, work logs, and reports. It runs entirely on your machine: SQLite on disk, no accounts, no cloud, no telemetry.
 
 ## Why this project
 
@@ -37,7 +43,7 @@ Implemented in the released code (verified by 45 backend + 26 frontend tests):
 
 | Dashboard (dark) | Reports page | Task list |
 |---|---|---|
-| ![Dashboard](docs/screenshots/dashboard-refined-dark.png) | ![Reports](docs/screenshots/phase4/reports-page.png) | ![Tasks](docs/screenshots/phase2/tasks-light.png) |
+| ![Dashboard (light)](docs/screenshots/dashboard-refined-light.png) | ![Reports](docs/screenshots/phase4/reports-page.png) | ![Tasks](docs/screenshots/phase2/tasks-light.png) |
 
 More screenshots live in `docs/screenshots/` (per-phase folders plus refinement shots).
 

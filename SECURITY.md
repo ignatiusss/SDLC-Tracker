@@ -2,7 +2,7 @@
 
 ## Scope
 
-Personal SDLC Tracker is a **local-first, single-user application**. By design it:
+Personal SDLC Tracker (the application in SDLC Learning Lab) is a **local-first, single-user application**. By design it:
 
 - Binds to loopback only (`127.0.0.1:3000`) and exposes no public service
 - Has no authentication, accounts, or multi-tenancy (single human operator on one machine)

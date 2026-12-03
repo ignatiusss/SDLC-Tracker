@@ -1,4 +1,4 @@
-# Contributing to Personal SDLC Tracker
+# Contributing to SDLC Learning Lab
 
 Personal SDLC Tracker is a local-first, single-user tool. Contributions should respect its design constraints: **no cloud, no authentication, no automatic Git execution, loopback-only**.
 
