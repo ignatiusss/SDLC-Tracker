@@ -41,9 +41,9 @@ Implemented in the released code (verified by 45 backend + 26 frontend tests):
 
 ## Screenshots
 
-| Dashboard (dark) | Reports page | Task list |
+| Dashboard (dark) | Reports (light) | Tasks (light) |
 |---|---|---|
-| ![Dashboard (light)](docs/screenshots/dashboard-refined-light.png) | ![Reports](docs/screenshots/phase4/reports-page.png) | ![Tasks](docs/screenshots/phase2/tasks-light.png) |
+| ![Dashboard (dark)](docs/screenshots/phase2/dashboard-dark.png) | ![Reports (light)](docs/screenshots/phase4/reports-page.png) | ![Tasks (light)](docs/screenshots/phase2/tasks-light.png) |
 
 More screenshots live in `docs/screenshots/` (per-phase folders plus refinement shots).
 
