@@ -9,7 +9,7 @@
 |---|---|---|
 | Backend (Rust/Axum) | `http://127.0.0.1:3000` | `cd backend && cargo run` |
 | Frontend (Vite dev) | `http://localhost:5173` | `cd frontend && npm run dev` |
-| Database | `backend/data/sdlc-tracker.sqlite` | dibuat + di-migrate otomatis saat backend start |
+| Database | `data/sdlc-tracker.sqlite` | dibuat + di-migrate otomatis saat backend start |
 | Frontend production build | `http://localhost:4173` | `cd frontend && npm run preview` |
 
 ---
