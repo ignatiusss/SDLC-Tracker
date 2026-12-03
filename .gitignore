@@ -1,0 +1,22 @@
+# Rust build artifacts
+backend/target/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# Local application data (database, uploads) — never commit user data
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+data/*
+!data/.gitkeep
+data/attachments/
+backend/data/
+
+# OS / editor noise
+.DS_Store
+
+# Local environment overrides (.env.example is the committed template)
+.env.local
+frontend/.env

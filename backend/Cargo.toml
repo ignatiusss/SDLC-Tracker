@@ -1,0 +1,38 @@
+# Personal SDLC Tracker — backend
+#
+# Phase 1: foundation only (health, config, SQLite + migrations).
+# Beginner-friendly: few dependencies, plain functions, no frameworks beyond Axum.
+
+[package]
+name = "sdlc-tracker-backend"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# HTTP server framework (routes, handlers, state). The "multipart"
+# feature (Phase 3) adds the `Multipart` extractor used by
+# POST /api/tasks/:id/attachments.
+axum = { version = "0.8", features = ["multipart"] }
+# Async runtime + macros (#[tokio::main]).
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+# Database access: async SQLite + built-in migration runner.
+sqlx = { version = "0.8", features = ["sqlite", "runtime-tokio"] }
+# JSON serialization of request/response structs.
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# HTTP tower layers: CORS + request tracing.
+tower = "0.5"
+tower-http = { version = "0.7", features = ["cors", "trace"] }
+# Structured logging.
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+# Date/time: `Local::now()` gives the host's local date (SRS A-09:
+# "today" = host local time zone). Chosen over hand-rolled civil-date
+# math: correct, maintained, and readable.
+chrono = "0.4"
+printpdf = "0.13.0"
+rust_xlsxwriter = { version = "0.105.0", features = ["chrono"] }
+
+[dev-dependencies]
+# Temporary directories for database tests.
+tempfile = "3"
